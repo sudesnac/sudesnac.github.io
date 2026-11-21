@@ -58,6 +58,9 @@ const enPublicationsPageData = {
  type_two_title: "Conference Papers",
  type_two_items: [
  {
+ citation: `Hosokawa, T., Chakraborty, S., & Morita, T. (2027). RDFS-LLM-Bench: A benchmark for evaluating RDF schema inference in LLMs. In M. Koubarakis et al. (Eds.), *The Semantic Web – ISWC 2026* (Lecture Notes in Computer Science, Vol. 17128, pp. 221–239). Springer. https://doi.org/10.1007/978-3-032-42029-9_12`
+ },
+ {
  citation: `Shimoma, H., Chakraborty, S., Morita, T., Ohta, A., Asada, M., Egami, S., Ugai, T., & Hamasaki, M. (2026). RAG-enhanced prompt compression with need-oriented knowledge for dialog-based embodied navigation. *Proceedings of the 18th International Conference on Agents and Artificial Intelligence (ICAART)*, 4, 3055–3062. https://doi.org/10.5220/0014352900004052`
  },
  {
@@ -154,7 +157,7 @@ type_four_items: [
 
 // ---------- Research page data
 const enResearchPageData = {
-  title: "Research and Teaching",
+  title: "Research",
   content: `
   <p class="research_intro">
     The brain is organized along large-scale axes that run from sensory and motor systems to networks for abstract thought. I study how this organization, and the subcortical systems that shape it, change with aging and neurodegenerative disease, and how it supports everyday abilities such as listening to and understanding a story. To do this, I combine multimodal MRI, connectivity gradients, and computational models, including language models.
@@ -309,7 +312,8 @@ const enJobsPageData = {
       title: "Instructor",
       company: "Aoyama Gakuin University, College of Science and Engineering",
       category: "Teaching",
-      date: "Now",
+      startData: "Apr 2024",
+      endDate: null,
       location: " (Japan)",
       abstract: "Practical I (Java), Practical II (Ruby), and Lab III (business support systems)",
       achievements: [],

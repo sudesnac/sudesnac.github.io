@@ -240,7 +240,7 @@ $(document).ready(function () {
 			lang === "en" ? enResearchPageData.content : faResearchPageData.content;
 
 		const researchNav = {
-			research_nav_title: lang === "en" ? "Research and Teaching" : "研究・教育",
+			research_nav_title: lang === "en" ? "Research" : "研究",
 			research_nav_theme1: lang === "en" ? "Cholinergic connectivity and aging" : "コリン作動性結合と加齢",
 			research_nav_theme2: lang === "en" ? "Listening, language, and models" : "物語聴取・言語理解と計算モデル",
 			research_nav_teaching: lang === "en" ? "Teaching and supervision" : "教育・研究指導",

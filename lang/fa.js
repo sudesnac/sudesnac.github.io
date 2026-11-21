@@ -54,6 +54,9 @@ const faPublicationsPageData = {
   type_two_title: "国際会議論文",
   type_two_items: [
     {
+ citation: `Hosokawa, T., Chakraborty, S., & Morita, T. (2027). RDFS-LLM-Bench: A benchmark for evaluating RDF schema inference in LLMs. In M. Koubarakis et al. (Eds.), *The Semantic Web – ISWC 2026* (Lecture Notes in Computer Science, Vol. 17128, pp. 221–239). Springer. https://doi.org/10.1007/978-3-032-42029-9_12`
+ },
+ {
  citation: `Shimoma, H., Chakraborty, S., Morita, T., Ohta, A., Asada, M., Egami, S., Ugai, T., & Hamasaki, M. (2026). RAG-enhanced prompt compression with need-oriented knowledge for dialog-based embodied navigation. *Proceedings of the 18th International Conference on Agents and Artificial Intelligence (ICAART)*, 4, 3055–3062. https://doi.org/10.5220/0014352900004052`
  },
  {
@@ -148,7 +151,7 @@ const faPublicationsPageData = {
 };
 
 const faResearchPageData = {
-  title: "研究・教育",
+  title: "研究",
   content: `
   <p class="research_intro">
     脳は、感覚・運動系から抽象的な思考を担うネットワークへと連なる大域的な軸に沿って組織化されています。この組織化と、それを形づくる皮質下の神経系が、加齢や神経変性疾患によってどのように変化するのか、また物語を聞いて理解するといった日常の能力をどのように支えているのかを研究しています。そのために、マルチモーダルMRI、結合性勾配、言語モデルを含む計算モデルを組み合わせています。
@@ -302,7 +305,8 @@ const faJobsPageData = {
       title: "実習・実験担当",
       company: "青山学院大学理工学部情報テクノロジー学科",
       category: "Teaching",
-      date: "現在",
+      startData: "2024年4月",
+      endDate: null,
       location: "日本",
       abstract: "実習I（Java）、実習II（Ruby）、実験III（業務支援システム）",
       achievements: [],
