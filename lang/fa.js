@@ -1,7 +1,7 @@
 const faNavbarData = {
   title: "チャクラボルティ　シュデシナ",
   Home: "ホーム",
-  Research: "研究",
+  Research: "研究・教育",
   publications: "業績",
   Jobs: "経歴",
   Contact: "連絡先",
@@ -10,12 +10,23 @@ const faNavbarData = {
 const faHomePageData = {
   name: "チャクラボルティ　シュデシナ",
   jobTitle: "青山学院大学理工学部情報テクノロジー学科",
-  home_title: "略歴",
+  home_title: "自己紹介",
   home_content: ` <div class="about_content">
   <p>
-    2023年カナダのウェスタンオンタリオ大学医学部神経科学プログラム大学院博士課程修了．同年，ウェスタンオンタリオ大学Robart Research Institute客員研究員．2024年より青山学院大学理工学部情報テクノロジー学科助教．現在に至る．博士（神経科学）．脳MRI画像を用いた認知神経科学研究に従事．Organization for Human Brain Mapping会員．
+    青山学院大学理工学部情報テクノロジー学科 助教。脳の大域的な組織化、特に皮質―皮質下結合と、その加齢や神経変性疾患に伴う変化を研究しています。マルチモーダルMRIと計算論的手法を組み合わせるとともに、言語モデルを用いて言語理解とその神経基盤の解明にも取り組んでいます。
+  </p>
+  <p>
+    2023年カナダ・ウェスタンオンタリオ大学医学部神経科学プログラム博士課程修了。博士（神経科学）。同年より同大学 Robarts Research Institute 客員研究員。2024年より現職。Organization for Human Brain Mapping、人工知能学会 会員。
   </p>
 </div>
+
+  <h2 class="title news_title">ニュース</h2>
+  <ul class="news_list">
+    <li><span class="news_date">2026年12月</span><span><a href="https://agu-research-forum.web.app/" target="_blank" rel="noopener noreferrer">AGU Re:Search Forum 2026</a> にて「脳情報を可視化して認知機能の変化を捉える」と題してポスター発表を行います。</span></li>
+    <li><span class="news_date">2026年7月</span><span>青山学院大学の公開講座にて「脳情報を可視化する：認知機能変化の理解と予測へ」と題して講演しました。</span></li>
+    <li><span class="news_date">2026年6月</span><span>研究室の学生2名が OHBM 2026（フランス・ボルドー）で、言語モデルを用いた物語聴取時の脳活動予測に関するポスター発表を行いました。</span></li>
+  </ul>
+
 
   `,
 };
@@ -71,6 +82,12 @@ const faPublicationsPageData = {
   type_three_title: "国際会議発表",
   type_three_items: [
      {
+ citation: `Kawashima, S., Morita, T., & Chakraborty, S. (2026, June). Assessing sentence-level modulation for multimodal BOLD prediction during narrative comprehension. *OHBM Annual Meeting*, Bordeaux, France.`
+ },
+ {
+ citation: `Sato, Y., Morita, T., & Chakraborty, S. (2026, June). Language model sensitivity to narrative content and individual patterns in predicting BOLD signal. *OHBM Annual Meeting*, Bordeaux, France.`
+ },
+ {
  citation: `Kawashima, S., & Chakraborty, S. (2025, June). Neural correlates of sentence comprehension using sentence embedding on narrative fMRI data. *OHBM Annual Meeting*, Brisbane, Australia.`
  },
  {
@@ -131,9 +148,65 @@ const faPublicationsPageData = {
 };
 
 const faResearchPageData = {
-  title: "準備中",
+  title: "研究・教育",
   content: `
-    
+  <p class="research_intro">
+    脳は、感覚・運動系から抽象的な思考を担うネットワークへと連なる大域的な軸に沿って組織化されています。この組織化と、それを形づくる皮質下の神経系が、加齢や神経変性疾患によってどのように変化するのか、また物語を聞いて理解するといった日常の能力をどのように支えているのかを研究しています。そのために、マルチモーダルMRI、結合性勾配、言語モデルを含む計算モデルを組み合わせています。
+  </p>
+
+  <section class="research_theme" id="research-theme-1">
+    <h2><span class="theme_label">テーマ1</span>コリン作動性結合と加齢に伴う脳の組織化</h2>
+    <p>
+      前脳基底部から供給されるアセチルコリンは注意や記憶を支えており、この神経系はアルツハイマー病の早期から障害を受けます。しかし、ヒトの脳でコリン作動性回路がどのようにつながっているのかは、まだ十分に分かっていません。構造・機能・拡散MRIとPET画像を組み合わせ、これらの回路と大脳皮質を組織化する結合性勾配を可視化しています。さらに、皮質下の結合と脳の大域的な組織化が加齢や神経変性疾患によってどのように変化するかを調べ、認知機能の低下を早期に捉えるMRI指標の開発を目指しています。
+    </p>
+    <figure class="research_figure">
+      <img src="./files/images/Ach_gradient_Summary_Fig.svg" alt="前脳基底部の構造―機能結合、皮質VAChT濃度、投射線維長をまとめた皮質マップ" />
+      <figcaption>詳細は Chakraborty et al. (2024), <a href="https://doi.org/10.1038/s41467-024-53148-x" target="_blank" rel="noopener noreferrer"><em>Nature Communications</em></a> を参照。</figcaption>
+    </figure>
+    <h3>関連業績</h3>
+    <ol class="related_pubs">
+      <li>Chakraborty, S., et al. (2024). Multimodal gradients of basal forebrain connectivity across the neocortex. <em>Nature Communications, 15</em>, 8990. <a href="https://doi.org/10.1038/s41467-024-53148-x" target="_blank" rel="noopener noreferrer">DOI</a></li>
+      <li>Chakraborty, S., et al. (2024). Focal acetylcholinergic modulation of the human midcingulo-insular network during attention: Meta-analytic neuroimaging and behavioral evidence. <em>Journal of Neurochemistry, 168</em>(4), 397–413. <a href="https://doi.org/10.1111/jnc.15990" target="_blank" rel="noopener noreferrer">DOI</a></li>
+      <li>Chakraborty, S. (2023). <em>Multimodal connectivity of the human basal forebrain</em> (Doctoral dissertation, Western University). <a href="https://uwo.scholaris.ca/items/45b61f47-6657-45e8-a074-7423dacca1e4" target="_blank" rel="noopener noreferrer">博士論文</a></li>
+    </ol>
+  </section>
+
+  <section class="research_theme" id="research-theme-2">
+    <h2><span class="theme_label">テーマ2</span>物語の聴取・言語理解と計算モデル</h2>
+    <p>
+      物語を聞くことには、聴覚、記憶、注意、言語が同時に関わります。自然で負担の少ない課題であるため、物語の理解は加齢に伴う認知機能を捉えるシンプルな手がかりになる可能性があります。物語聴取中に計測したfMRIを用いて、脳がどのように意味を組み立てるのか、また聴取中に脳の大域的な組織化がどのように現れるのかを調べています。研究室の学生とともに、言語モデルを用いて物語に対する脳活動の予測にも取り組んでいます。今後は、ヒトの脳における注意とTransformerモデルの注意機構を比較し、両者が時間とともに情報をどのように選択・統合するのかを明らかにしたいと考えています。
+    </p>
+    <h3>関連業績</h3>
+    <ol class="related_pubs">
+      <li>Kawashima, S., Morita, T., &amp; Chakraborty, S. (2026). Assessing sentence-level modulation for multimodal BOLD prediction during narrative comprehension. <em>OHBM Annual Meeting</em>, Bordeaux, France.</li>
+      <li>Sato, Y., Morita, T., &amp; Chakraborty, S. (2026). Language model sensitivity to narrative content and individual patterns in predicting BOLD signal. <em>OHBM Annual Meeting</em>, Bordeaux, France.</li>
+      <li>Kawashima, S., &amp; Chakraborty, S. (2025). Neural correlates of sentence comprehension using sentence embedding on narrative fMRI data. <em>Aperture Neuro</em>, OHBM 2025 Annual Meeting Abstract Book. <a href="https://doi.org/10.5281/zenodo.15641972" target="_blank" rel="noopener noreferrer">DOI</a></li>
+      <li>Chakraborty, S. (2025). Auditory narrative processing: Cortical gradients in story listening. <em>Aperture Neuro</em>, OHBM 2025 Annual Meeting Abstract Book. <a href="https://doi.org/10.5281/zenodo.15641972" target="_blank" rel="noopener noreferrer">DOI</a></li>
+    </ol>
+  </section>
+
+  <section class="research_theme" id="research-teaching">
+    <h2>教育・研究指導</h2>
+    <p>
+      プログラミング関連の実習・実験科目を担当し、脳科学グループで学部生・大学院生の研究指導を行っています（<a href="./jobs.html#cv-work-teaching">経歴</a>も参照）。学生は上記の研究テーマに関連した課題に取り組みます。脳の働きや認知機能に関するその他のテーマも、相談のうえで取り組むことができます。
+    </p>
+    <h3>担当科目</h3>
+    <ul>
+      <li><strong>実習I（Java）：</strong>Javaの基礎（メソッド、コレクション、インタフェース、ファイル入出力）</li>
+      <li><strong>実習II（Ruby）：</strong>Ruby on Railsによるウェブアプリケーション開発（MVC、データベース、認証）</li>
+      <li><strong>実験III：</strong>業務支援システムのオブジェクト指向分析・設計とJavaによる開発</li>
+    </ul>
+    <h3>学生の研究テーマ</h3>
+    <ul>
+      <li><strong>脳科学×人工知能：</strong>言語モデルと言語理解（fMRI信号の予測、聴覚情報処理）、fMRI信号・年齢・疾患の予測モデル</li>
+      <li><strong>脳機能ネットワーク：</strong>結合性勾配（Gradients）による階層性の解析、その再現性、認知機能・疾患との関係</li>
+      <li><strong>ツール開発：</strong>専門外の人でも自然言語でニューロイメージングデータを検索できるシステム（検索拡張生成によるBIDSデータセット検索）や、関連するPythonライブラリの開発</li>
+    </ul>
+    <h3>研究室の活動</h3>
+    <p>
+      卒業研究Iでは、脳科学輪講に参加しながら、簡単なPython演習からニューロイメージング解析へと段階的に学びます。その後は研究進捗報告を重ね、合同研究発表会に臨みます。学生の研究成果は国際会議（OHBM）などで発表されています（テーマ2を参照）。
+    </p>
+  </section>
   `,
 };
 
@@ -190,7 +263,7 @@ const faJobsPageData = {
       startData: "2024年4月",
       endDate: null,
       location: "日本",
-      abstract: "",
+      abstract: "ニューロイメージング研究、プログラミング関連科目の教育、学部生・大学院生の研究指導",
       achievements: [],
     },
     {
@@ -200,7 +273,7 @@ const faJobsPageData = {
       startData: "2023年9月",
       endDate: null,
       location: "カナダ",
-      abstract: "",
+      abstract: "海馬および視覚経路に関するプロジェクトを含む、神経画像の共同研究",
       achievements: [],
     },
     {
@@ -225,6 +298,25 @@ const faJobsPageData = {
     },
 
     // ===== Teaching =====
+    {
+      title: "実習・実験担当",
+      company: "青山学院大学理工学部情報テクノロジー学科",
+      category: "Teaching",
+      date: "現在",
+      location: "日本",
+      abstract: "実習I（Java）、実習II（Ruby）、実験III（業務支援システム）",
+      achievements: [],
+    },
+    {
+      title: "研究指導",
+      company: "青山学院大学理工学部情報テクノロジー学科",
+      category: "Teaching",
+      startData: "2024年4月",
+      endDate: null,
+      location: "日本",
+      abstract: "卒業研究I・II、理工学特別 実験・演習（修士）",
+      achievements: ["卒業研究I：脳科学輪講、Pythonの基礎演習からニューロイメージング解析演習へ"],
+    },
     {
       title: "ティーチング・アシスタント（TA）",
       company: "ウェスタンオンタリオ大学",
@@ -351,5 +443,25 @@ const faJobsPageData = {
       abstract: "日本語書籍・雑誌の目録作成",
       achievements: [],
     },
+    // ===== Outreach =====
+    {
+      title: "ポスター発表（予定）",
+      company: `<a href="https://agu-research-forum.web.app/" target="_blank" rel="noopener noreferrer">AGU Re:Search Forum 2026</a>（青山学院大学）`,
+      category: "Outreach",
+      date: "2026年12月",
+      location: "日本",
+      abstract: "脳情報を可視化して認知機能の変化を捉える",
+      achievements: [],
+    },
+    {
+      title: "公開講座 講師",
+      company: "青山学院大学",
+      category: "Outreach",
+      date: "2026年7月",
+      location: "日本",
+      abstract: "脳情報を可視化する：認知機能変化の理解と予測へ",
+      achievements: [],
+    },
+
   ],
 };

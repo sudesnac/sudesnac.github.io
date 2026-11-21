@@ -231,13 +231,24 @@ $(document).ready(function () {
 	// Research page data
 	function researchData() {
 		document.getElementById("page_title").innerText =
-			lang === "en" ? "Research" : "研究";
+			lang === "en" ? "Research and Teaching" : "研究・教育";
 
 		document.getElementById("research_title").innerHTML =
 			lang === "en" ? enResearchPageData.title : faResearchPageData.title;
 
 		document.getElementById("research_data").innerHTML =
 			lang === "en" ? enResearchPageData.content : faResearchPageData.content;
+
+		const researchNav = {
+			research_nav_title: lang === "en" ? "Research and Teaching" : "研究・教育",
+			research_nav_theme1: lang === "en" ? "Cholinergic connectivity and aging" : "コリン作動性結合と加齢",
+			research_nav_theme2: lang === "en" ? "Listening, language, and models" : "物語聴取・言語理解と計算モデル",
+			research_nav_teaching: lang === "en" ? "Teaching and supervision" : "教育・研究指導",
+		};
+		Object.entries(researchNav).forEach(([id, text]) => {
+			const el = document.getElementById(id);
+			if (el) el.innerText = text;
+		});
 	}
 
 	if (pathname === "/research") {
@@ -271,6 +282,7 @@ $(document).ready(function () {
 
     setSide("cv_nav_work_academic", lang === "en" ? "Academic" : "学術");
     setSide("cv_nav_work_teaching", lang === "en" ? "Teaching" : "教育");
+    setSide("cv_nav_work_outreach", lang === "en" ? "Outreach" : "社会貢献・アウトリーチ");
     setSide("cv_nav_work_nonacademic", lang === "en" ? "Non-academic" : "企業・非学術");
     setSide("cv_nav_work_other", lang === "en" ? "Other" : "その他");
 
@@ -334,8 +346,12 @@ $(document).ready(function () {
               <div class="cv_item_header">
                 <div class="cv_item_title">${job.title ?? ""}</div>
                 <div class="cv_item_meta">
-                  ${job.startData ?? ""}${job.startData ? " – " : ""}${
-                    job.endDate ? job.endDate : lang === "en" ? "Now" : "現在"
+                  ${
+                    job.date
+                      ? job.date
+                      : `${job.startData ?? ""}${job.startData ? " – " : ""}${
+                          job.endDate ? job.endDate : lang === "en" ? "Now" : "現在"
+                        }`
                   }
                 </div>
               </div>
@@ -365,6 +381,7 @@ $(document).ready(function () {
     const teaching = byCat("Teaching");
     const nonAcademic = byCat("Non-academic");
     const other = byCat("Other");
+    const outreach = byCat("Outreach");
 
     // Render
     document.getElementById("jobs_data").innerHTML = `
@@ -396,6 +413,11 @@ $(document).ready(function () {
           ${renderWorkExperience(teaching)}
         </div>
 
+        <div class="cv_subsection" id="cv-work-outreach">
+          <h4 class="cv_subheading">${lang === "en" ? "Outreach" : "社会貢献・アウトリーチ"}</h4>
+          ${renderWorkExperience(outreach)}
+        </div>
+
         <div class="cv_subsection" id="cv-work-nonacademic">
           <h4 class="cv_subheading">${lang === "en" ? "Non-academic" : "企業・非学術"}</h4>
           ${renderWorkExperience(nonAcademic)}
@@ -407,6 +429,12 @@ $(document).ready(function () {
         </div>
       </section>
     `;
+
+    // The CV is rendered by JavaScript, so jump to a #section link after rendering
+    if (window.location.hash) {
+      const target = document.getElementById(window.location.hash.slice(1));
+      if (target) target.scrollIntoView();
+    }
   }
 
   if (pathname === "/jobs") {

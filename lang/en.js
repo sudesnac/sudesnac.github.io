@@ -2,7 +2,7 @@
 const enNavbarData = {
   title: "Sudesna Chakraborty",
   Home: "Home",
-  Research: "Research",
+  Research: "Research and Teaching",
   publications: "Publications",
   Jobs: "CV",
   Contact: "Contact",
@@ -16,9 +16,19 @@ const enHomePageData = {
   home_content: `
   <div class="about_content">
   <p>
-    I am a neuroimaging researcher at Aoyama Gakuin University investigating macroscale brain organization, with a focus on cortico–subcortical connectivity and how it changes with aging. My work combines multimodal MRI and computational modeling to understand how large-scale brain networks support complex cognition across the lifespan. I am also exploring how emerging language models can help us better understand language comprehension and its neural basis.
+    I am an Assistant Professor in the College of Science and Engineering at Aoyama Gakuin University. I study macroscale brain organization, with a focus on cortico–subcortical connectivity and how it changes with aging and neurodegenerative disease. My work combines multimodal MRI and computational approaches, and I also use language models to better understand language comprehension and its neural basis.
+  </p>
+  <p>
+    I received my PhD in Neuroscience from Western University (Canada) in 2023, and I continue as Associated Research Staff at the Robarts Research Institute.
   </p>
   </div>
+
+  <h2 class="title news_title">News</h2>
+  <ul class="news_list">
+    <li><span class="news_date">Dec 2026</span><span>Upcoming poster at the <a href="https://agu-research-forum.web.app/" target="_blank" rel="noopener noreferrer">AGU Re:Search Forum 2026</a>, "Visualizing brain information to capture changes in cognitive function."</span></li>
+    <li><span class="news_date">Jul 2026</span><span>Gave a public lecture at Aoyama Gakuin University, "Visualizing brain information: Toward understanding and predicting changes in cognitive function."</span></li>
+    <li><span class="news_date">Jun 2026</span><span>Two students from our lab presented posters at OHBM 2026 in Bordeaux, France, on predicting brain responses during story listening with language models.</span></li>
+  </ul>
   `,
 };
 
@@ -76,6 +86,12 @@ const enPublicationsPageData = {
  type_three_title: "Conference Presentations",
  type_three_items: [
   {
+ citation: `Kawashima, S., Morita, T., & Chakraborty, S. (2026, June). Assessing sentence-level modulation for multimodal BOLD prediction during narrative comprehension. *OHBM Annual Meeting*, Bordeaux, France.`
+ },
+ {
+ citation: `Sato, Y., Morita, T., & Chakraborty, S. (2026, June). Language model sensitivity to narrative content and individual patterns in predicting BOLD signal. *OHBM Annual Meeting*, Bordeaux, France.`
+ },
+ {
  citation: `Kawashima, S., & Chakraborty, S. (2025, June). Neural correlates of sentence comprehension using sentence embedding on narrative fMRI data. *OHBM Annual Meeting*, Brisbane, Australia.`
  },
  {
@@ -138,9 +154,65 @@ type_four_items: [
 
 // ---------- Research page data
 const enResearchPageData = {
-  title: "under construction...",
+  title: "Research and Teaching",
   content: `
-    
+  <p class="research_intro">
+    The brain is organized along large-scale axes that run from sensory and motor systems to networks for abstract thought. I study how this organization, and the subcortical systems that shape it, change with aging and neurodegenerative disease, and how it supports everyday abilities such as listening to and understanding a story. To do this, I combine multimodal MRI, connectivity gradients, and computational models, including language models.
+  </p>
+
+  <section class="research_theme" id="research-theme-1">
+    <h2><span class="theme_label">Theme 1</span>Cholinergic connectivity and brain organization in aging</h2>
+    <p>
+      Acetylcholine from the basal forebrain supports attention and memory, and this system is affected early in Alzheimer's disease. However, how cholinergic circuits connect across the human brain is still poorly understood. I combine structural, functional, and diffusion MRI with PET to map these circuits and the connectivity gradients that organize the cortex. Building on these maps, I study how subcortical connectivity and large-scale brain organization change with aging and neurodegenerative disease, with the goal of finding early MRI markers of decline.
+    </p>
+    <figure class="research_figure">
+      <img src="./files/images/Ach_gradient_Summary_Fig.svg" alt="Cortical maps summarizing basal forebrain structure-function tethering, cortical VAChT concentration, and fiber length of basal forebrain projections" />
+      <figcaption>For details, see Chakraborty et al. (2024), <a href="https://doi.org/10.1038/s41467-024-53148-x" target="_blank" rel="noopener noreferrer"><em>Nature Communications</em></a>.</figcaption>
+    </figure>
+    <h3>Related publications</h3>
+    <ol class="related_pubs">
+      <li>Chakraborty, S., et al. (2024). Multimodal gradients of basal forebrain connectivity across the neocortex. <em>Nature Communications, 15</em>, 8990. <a href="https://doi.org/10.1038/s41467-024-53148-x" target="_blank" rel="noopener noreferrer">DOI</a></li>
+      <li>Chakraborty, S., et al. (2024). Focal acetylcholinergic modulation of the human midcingulo-insular network during attention: Meta-analytic neuroimaging and behavioral evidence. <em>Journal of Neurochemistry, 168</em>(4), 397–413. <a href="https://doi.org/10.1111/jnc.15990" target="_blank" rel="noopener noreferrer">DOI</a></li>
+      <li>Chakraborty, S. (2023). <em>Multimodal connectivity of the human basal forebrain</em> (Doctoral dissertation, Western University). <a href="https://uwo.scholaris.ca/items/45b61f47-6657-45e8-a074-7423dacca1e4" target="_blank" rel="noopener noreferrer">View</a></li>
+    </ol>
+  </section>
+
+  <section class="research_theme" id="research-theme-2">
+    <h2><span class="theme_label">Theme 2</span>Listening, language, and computational models</h2>
+    <p>
+      Listening to a story draws on hearing, memory, attention, and language at the same time. Because it is natural and easy to do, story comprehension may offer a simple window into cognitive ability as we age. I use fMRI recorded during story listening to study how the brain builds meaning and how large-scale brain organization appears during listening. With students in our lab, I use language models to predict brain responses to stories. Looking ahead, I aim to compare attention in the human brain with attention mechanisms in transformer models, to better understand how each selects and integrates information over time.
+    </p>
+    <h3>Related publications</h3>
+    <ol class="related_pubs">
+      <li>Kawashima, S., Morita, T., &amp; Chakraborty, S. (2026). Assessing sentence-level modulation for multimodal BOLD prediction during narrative comprehension. <em>OHBM Annual Meeting</em>, Bordeaux, France.</li>
+      <li>Sato, Y., Morita, T., &amp; Chakraborty, S. (2026). Language model sensitivity to narrative content and individual patterns in predicting BOLD signal. <em>OHBM Annual Meeting</em>, Bordeaux, France.</li>
+      <li>Kawashima, S., &amp; Chakraborty, S. (2025). Neural correlates of sentence comprehension using sentence embedding on narrative fMRI data. <em>Aperture Neuro</em>, OHBM 2025 Annual Meeting Abstract Book. <a href="https://doi.org/10.5281/zenodo.15641972" target="_blank" rel="noopener noreferrer">DOI</a></li>
+      <li>Chakraborty, S. (2025). Auditory narrative processing: Cortical gradients in story listening. <em>Aperture Neuro</em>, OHBM 2025 Annual Meeting Abstract Book. <a href="https://doi.org/10.5281/zenodo.15641972" target="_blank" rel="noopener noreferrer">DOI</a></li>
+    </ol>
+  </section>
+
+  <section class="research_theme" id="research-teaching">
+    <h2>Teaching and supervision</h2>
+    <p>
+      I teach programming courses and supervise undergraduate and master's students in our brain science group (see the <a href="./jobs.html#cv-work-teaching">CV</a>). Students work on projects connected to the research themes above, and they can also propose their own topics on brain function and cognition in consultation with me.
+    </p>
+    <h3>Courses</h3>
+    <ul>
+      <li><strong>Practical I (Java).</strong> Java fundamentals, including methods, collections, interfaces, and file input/output.</li>
+      <li><strong>Practical II (Ruby).</strong> Web application development with Ruby on Rails (MVC, databases, authentication).</li>
+      <li><strong>Lab III.</strong> Object-oriented analysis, design, and development of a business support system in Java.</li>
+    </ul>
+    <h3>Student research topics</h3>
+    <ul>
+      <li><strong>Brain science and AI.</strong> Language models and language comprehension, such as predicting fMRI signals and studying auditory processing, and prediction models for fMRI signals, age, and disease.</li>
+      <li><strong>Brain functional networks.</strong> Gradient analysis of brain organization, its reproducibility, and its links to cognitive function and disease.</li>
+      <li><strong>Tool development.</strong> Tools for working with neuroimaging data, such as a retrieval-augmented system for searching BIDS datasets in plain language, and related Python libraries.</li>
+    </ul>
+    <h3>Group activities</h3>
+    <p>
+      In the first undergraduate thesis course, students join a brain science reading seminar and start with simple Python exercises before moving on to neuroimaging analysis. They then give regular progress reports, leading to a joint research presentation. Student work has been presented at international conferences such as OHBM (see Theme 2).
+    </p>
+  </section>
   `,
 };
 
@@ -198,7 +270,7 @@ const enJobsPageData = {
       startData: "April 2024",
       endDate: null,
       location: " (Japan)",
-      abstract: "",
+      abstract: "Neuroimaging research, teaching programming courses, and supervising undergraduate and master's students",
       achievements: [],
     },
     {
@@ -208,7 +280,7 @@ const enJobsPageData = {
       startData: "Sep 2023",
       endDate: null,
       location: " (Canada)",
-      abstract: "",
+      abstract: "Ongoing collaborative neuroimaging research, including projects on the hippocampus and the visual pathway",
       achievements: [],
     },
     {
@@ -233,6 +305,25 @@ const enJobsPageData = {
     },
 
     // ===== Teaching =====
+    {
+      title: "Instructor",
+      company: "Aoyama Gakuin University, College of Science and Engineering",
+      category: "Teaching",
+      date: "Now",
+      location: " (Japan)",
+      abstract: "Practical I (Java), Practical II (Ruby), and Lab III (business support systems)",
+      achievements: [],
+    },
+    {
+      title: "Research Supervisor",
+      company: "Aoyama Gakuin University, College of Science and Engineering",
+      category: "Teaching",
+      startData: "Apr 2024",
+      endDate: null,
+      location: " (Japan)",
+      abstract: "Undergraduate thesis research and master's research supervision",
+      achievements: ["First undergraduate thesis course: brain science reading seminar and neuroimaging exercises, from introductory Python to neuroimaging analysis"],
+    },
     {
       title: "Teaching Assistant",
       company: "Western University",
@@ -359,5 +450,25 @@ const enJobsPageData = {
       abstract: "Catalogued Japanese books and magazines",
       achievements: [],
     },
+    // ===== Outreach =====
+    {
+      title: "Poster Presentation (upcoming)",
+      company: `<a href="https://agu-research-forum.web.app/" target="_blank" rel="noopener noreferrer">AGU Re:Search Forum 2026</a>, Aoyama Gakuin University`,
+      category: "Outreach",
+      date: "Dec 2026",
+      location: " (Japan)",
+      abstract: "Visualizing brain information to capture changes in cognitive function",
+      achievements: [],
+    },
+    {
+      title: "Public Lecture",
+      company: "Aoyama Gakuin University",
+      category: "Outreach",
+      date: "Jul 2026",
+      location: " (Japan)",
+      abstract: "Visualizing brain information: Toward understanding and predicting changes in cognitive function",
+      achievements: [],
+    },
+
   ],
 };
