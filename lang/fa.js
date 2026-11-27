@@ -320,7 +320,7 @@ const faJobsPageData = {
       endDate: null,
       location: "日本",
       abstract: "卒業研究I・II、理工学特別 実験・演習（修士）",
-      achievements: ["卒業研究I：脳科学輪講、Pythonの基礎演習からニューロイメージング解析演習へ"],
+      achievements: ["卒業研究、脳科学輪講、Pythonの基礎演習・ニューロイメージング解析演習"],
     },
     {
       title: "ティーチング・アシスタント（TA）",

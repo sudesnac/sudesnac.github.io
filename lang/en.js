@@ -327,7 +327,7 @@ const enJobsPageData = {
       endDate: null,
       location: " (Japan)",
       abstract: "Undergraduate thesis research and master's research supervision",
-      achievements: ["First undergraduate thesis course: brain science reading seminar and neuroimaging exercises, from introductory Python to neuroimaging analysis"],
+      achievements: ["Undergraduate thesis course, Neuroscience reading seminar and neuroimaging exercises, from introductory Python to neuroimaging analysis"],
     },
     {
       title: "Teaching Assistant",
