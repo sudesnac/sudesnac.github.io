@@ -16,7 +16,7 @@ const enHomePageData = {
   home_content: `
   <div class="about_content">
   <p>
-    I am an Assistant Professor in the College of Science and Engineering at Aoyama Gakuin University. I study macroscale brain organization, with a focus on cortico–subcortical connectivity and how it changes with aging and neurodegenerative disease. My work combines multimodal MRI and computational approaches, and I also use language models to better understand language comprehension and its neural basis.
+    I am an Assistant Professor in the College of Science and Engineering at Aoyama Gakuin University. I study macroscale brain organization, with a focus on cortico–subcortical connectivity and how it changes with aging and neurodegenerative disease. My work combines multimodal MRI and computational approaches.
   </p>
   <p>
     I received my PhD in Neuroscience from Western University (Canada) in 2023, and I continue as Associated Research Staff at the Robarts Research Institute.
@@ -166,7 +166,13 @@ const enResearchPageData = {
   <section class="research_theme" id="research-theme-1">
     <h2><span class="theme_label">Theme 1</span>Cholinergic connectivity and brain organization in aging</h2>
     <p>
-      Acetylcholine from the basal forebrain supports attention and memory, and this system is affected early in Alzheimer's disease. However, how cholinergic circuits connect across the human brain is still poorly understood. I combine structural, functional, and diffusion MRI with PET to map these circuits and the connectivity gradients that organize the cortex. Building on these maps, I study how subcortical connectivity and large-scale brain organization change with aging and neurodegenerative disease, with the goal of finding early MRI markers of decline.
+      The cholinergic innervation of the cortex originates almost entirely from neurons in the basal forebrain (BF). This signaling plays a crucial role in attention and other cognitive processes, and its failure is linked to cognitive impairment, including Alzheimer's disease. However, much of our knowledge of these projections comes from animal studies, and it is unclear how BF cholinergic neurons are organized in the human brain.
+    </p>
+    <p>
+      In my PhD work, I combined high-resolution 7T diffusion and resting-state functional MRI with [18F]FEOBV PET, a marker of cholinergic nerve terminals, to map BF connectivity with the neocortex. Similar to mice and monkeys, the BF divides broadly into anteromedial and posterolateral subregions. Using connectivity gradients, I found that moving from anteromedial to posterolateral BF, structural and functional connectivity become progressively divergent, most strongly in the nucleus basalis of Meynert. In the cortex, this divergence was greatest in transmodal areas linked to the ventral attention network, which are also among the most densely innervated by cholinergic projections. A meta-analysis further showed that pharmacologically enhancing acetylcholine produces diverse but functionally integrated activity overlapping this network.
+    </p>
+    <p>
+      Building on these maps, I study how subcortical connectivity and large-scale brain organization change with aging and neurodegenerative disease, with the goal of finding early MRI markers of decline before cognitive symptoms begin.
     </p>
     <figure class="research_figure">
       <img src="./files/images/Ach_gradient_Summary_Fig.svg" alt="Cortical maps summarizing basal forebrain structure-function tethering, cortical VAChT concentration, and fiber length of basal forebrain projections" />
@@ -183,7 +189,7 @@ const enResearchPageData = {
   <section class="research_theme" id="research-theme-2">
     <h2><span class="theme_label">Theme 2</span>Listening, language, and computational models</h2>
     <p>
-      Listening to a story draws on hearing, memory, attention, and language at the same time. Because it is natural and easy to do, story comprehension may offer a simple window into cognitive ability as we age. I use fMRI recorded during story listening to study how the brain builds meaning and how large-scale brain organization appears during listening. With students in our lab, I use language models to predict brain responses to stories. Looking ahead, I aim to compare attention in the human brain with attention mechanisms in transformer models, to better understand how each selects and integrates information over time.
+      Language comprehension is a fundamental human ability that enables communication and interaction with the world. Listening to a story draws on hearing, memory, attention, and language at the same time, and because it is natural and easy to do, story comprehension may offer a simple measure of cognitive ability as we age. Using publicly available naturalistic story-listening fMRI data (the <a href="https://openneuro.org/datasets/ds002345" target="_blank" rel="noopener noreferrer">Narratives</a> dataset), I study how the brain builds meaning from continuous speech, from early auditory cortex to the transmodal cortex, and how large-scale brain organization, captured by connectivity gradients, appears during listening. With students in our lab, I also use an encoding model framework with language model embeddings to predict brain responses to stories, and to separate effects of the story itself from individual differences among listeners.
     </p>
     <h3>Related publications</h3>
     <ol class="related_pubs">
@@ -197,7 +203,7 @@ const enResearchPageData = {
   <section class="research_theme" id="research-teaching">
     <h2>Teaching and supervision</h2>
     <p>
-      I teach programming courses and supervise undergraduate and master's students in our brain science group (see the <a href="./jobs.html#cv-work-teaching">CV</a>). Students work on projects connected to the research themes above, and they can also propose their own topics on brain function and cognition in consultation with me.
+      I teach programming courses and supervise undergraduate and master's students in our brain science group (see the <a href="./jobs.html#cv-work-teaching">CV</a>). Students work on projects connected to the research themes above, and they can also propose their own topics on brain function and cognition in consultation with me. Student work has been presented at international conferences such as OHBM (see Theme 2).
     </p>
     <h3>Courses</h3>
     <ul>
@@ -205,16 +211,11 @@ const enResearchPageData = {
       <li><strong>Practical II (Ruby).</strong> Web application development with Ruby on Rails (MVC, databases, authentication).</li>
       <li><strong>Lab III.</strong> Object-oriented analysis, design, and development of a business support system in Java.</li>
     </ul>
-    <h3>Student research topics</h3>
+    <h3>Research supervision</h3>
     <ul>
-      <li><strong>Brain science and AI.</strong> Language models and language comprehension, such as predicting fMRI signals and studying auditory processing, and prediction models for fMRI signals, age, and disease.</li>
-      <li><strong>Brain functional networks.</strong> Gradient analysis of brain organization, its reproducibility, and its links to cognitive function and disease.</li>
-      <li><strong>Tool development.</strong> Tools for working with neuroimaging data, such as a retrieval-augmented system for searching BIDS datasets in plain language, and related Python libraries.</li>
+      <li><strong>Undergraduate thesis research I/II (4th year).</strong> Brain science reading seminar, Python exercises leading to neuroimaging analysis, regular progress reports, and a joint research presentation.</li>
+      <li><strong>Master's research.</strong> Research projects related to the themes above.</li>
     </ul>
-    <h3>Group activities</h3>
-    <p>
-      In the first undergraduate thesis course, students join a brain science reading seminar and start with simple Python exercises before moving on to neuroimaging analysis. They then give regular progress reports, leading to a joint research presentation. Student work has been presented at international conferences such as OHBM (see Theme 2).
-    </p>
   </section>
   `,
 };
