@@ -25,7 +25,7 @@ const enHomePageData = {
 
   <h2 class="title news_title">News</h2>
   <ul class="news_list">
-    <li><span class="news_date">Dec 2026</span><span>Upcoming poster at the <a href="https://agu-research-forum.web.app/" target="_blank" rel="noopener noreferrer">AGU Re:Search Forum 2026</a>, "Visualizing brain information to capture changes in cognitive function."</span></li>
+    <li><span class="news_date">Dec 2026</span><span>Presented a poster at the <a href="https://agu-research-forum.web.app/" target="_blank" rel="noopener noreferrer">AGU Re:Search Forum 2026</a>, "Visualizing brain information to capture changes in cognitive function."</span></li>
     <li><span class="news_date">Jul 2026</span><span>Gave a public lecture at Aoyama Gakuin University, "Visualizing brain information: Toward understanding and predicting changes in cognitive function."</span></li>
     <li><span class="news_date">Jun 2026</span><span>Two students from our lab presented posters at OHBM 2026 in Bordeaux, France, on predicting brain responses during story listening with language models.</span></li>
   </ul>
@@ -457,7 +457,7 @@ const enJobsPageData = {
     },
     // ===== Outreach =====
     {
-      title: "Poster Presentation (upcoming)",
+      title: "Poster Presentation",
       company: `<a href="https://agu-research-forum.web.app/" target="_blank" rel="noopener noreferrer">AGU Re:Search Forum 2026</a>, Aoyama Gakuin University`,
       category: "Outreach",
       date: "Dec 2026",

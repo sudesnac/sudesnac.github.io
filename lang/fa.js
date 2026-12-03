@@ -22,7 +22,7 @@ const faHomePageData = {
 
   <h2 class="title news_title">ニュース</h2>
   <ul class="news_list">
-    <li><span class="news_date">2026年12月</span><span><a href="https://agu-research-forum.web.app/" target="_blank" rel="noopener noreferrer">AGU Re:Search Forum 2026</a> にて「脳情報を可視化して認知機能の変化を捉える」と題してポスター発表を行います。</span></li>
+    <li><span class="news_date">2026年12月</span><span><a href="https://agu-research-forum.web.app/" target="_blank" rel="noopener noreferrer">AGU Re:Search Forum 2026</a> にて「脳情報を可視化して認知機能の変化を捉える」と題してポスター発表を行いました。</span></li>
     <li><span class="news_date">2026年7月</span><span>青山学院大学の公開講座にて「脳情報を可視化する：認知機能変化の理解と予測へ」と題して講演しました。</span></li>
     <li><span class="news_date">2026年6月</span><span>研究室の学生2名が OHBM 2026（フランス・ボルドー）で、言語モデルを用いた物語聴取時の脳活動予測に関するポスター発表を行いました。</span></li>
   </ul>
@@ -450,7 +450,7 @@ const faJobsPageData = {
     },
     // ===== Outreach =====
     {
-      title: "ポスター発表（予定）",
+      title: "ポスター発表",
       company: `<a href="https://agu-research-forum.web.app/" target="_blank" rel="noopener noreferrer">AGU Re:Search Forum 2026</a>（青山学院大学）`,
       category: "Outreach",
       date: "2026年12月",
